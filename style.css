@@ -381,3 +381,46 @@ button:active {
         padding: 18px;
     }
 }
+
+
+/* Login Signup Link */
+
+.myform p {
+    text-align: center;
+    font-size: 15px;
+    color: var(--text);
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.myform p a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 5px;
+    transition: 0.3s ease;
+}
+
+.myform p a:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+/* Login Button */
+
+.myform button {
+    width: 100%;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.myform button:hover {
+    background-color: var(--primary-hover);
+}

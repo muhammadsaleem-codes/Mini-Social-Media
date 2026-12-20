@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="refreshPage(); showPostUi()">
+
+
+    <div class="header">
+        <ul>
+            <li><a href="./dashBoard.html">Dashboard</a></li>
+            <li><a href="myPsot.html"> My Posts </a></li>
+            <li><a href="myProfile.html">My profile</a></li>
+            <li><button onclick="logout()">Logout</button></li>
+
+        </ul>
+    </div>
+    <h1>Dashboard</h1>
+
+    <h1 id="heading2"></h1>
+
+    <div class="dashBoard-Container">
+        <h2>Creat Post</h2>
+        <h3>Created At</h3>
+        <input type="text" id="title" placeholder="Enter You Are title">
+        <textarea name="" id="Discription" rows="3" placeholder="Enter Youare Discription"></textarea>
+        <p>Post Privacy</p>
+        <select name="" id="select">
+            <option value="Public">Public</option>
+            <option value="Privte">privte</option>
+        </select>
+        <button onclick="createPost()">Create Post</button>
+    </div>
+
+
+
+    <div id="showPostuiContainer">
+        <!-- <p>Tital</p>
+        <p>date</p>
+        <p>Desc</p>
+        <p>email</p>
+        <button>update Post </button>
+        <button>Delete Post </button> -->
+    </div>
+</body>
+
+<script src="dashBoard.js"></script>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="authStateCheck()">
+    <h1>Sighn Up</h1>
+<div class="myform">
+    <div class="container">
+        <label for="">
+        Frist Name: <br>
+        <input type="text" id="FristName" placeholder="Enter You are Frist Name">
+    </label>  <br>
+    <label>
+        Last Name: <br>
+        <input type="text" id="LastName" placeholder="Enter You re Last Name">
+    </label><br>  
+    <label>
+        Email: <br>
+        <input type="text" id="email" placeholder="Enter You are Email Name">
+    </label> <br>
+    <p>Gender</p>
+   <label for="Male">
+    Male: 
+    <input type="radio" name="gender" id="Male" value="male">
+    <label for="Female">
+    Female:
+    <input type="radio" name="gender" id="Female" value="female">
+   </label>  <br> 
+   <label >
+    Password: <br>
+    <input type="password" id="Password" placeholder="Enter You Are Password">
+   </label>
+  <br>
+   <button type="button" onclick="sighnUpHandler()">Sighm Up</button>
+
+    </div>
+
+
+
+</div>
+
+
+
+</body>
+<script src="./sighnUp.js"></script>
+</html>

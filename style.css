@@ -1,0 +1,383 @@
+
+/* =================================
+   01. GLOBAL DESIGN SYSTEM
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+:root {
+    --background: #F5F1EB;
+    --surface: #FFFDFA;
+    --primary: #A65D45;
+    --primary-hover: #874632;
+    --dark: #302820;
+    --text: #51463E;
+    --muted: #8A7D72;
+    --border: #E6DDD3;
+    --soft: #EEE5DA;
+    --danger: #B94C42;
+    --shadow: 0 8px 28px rgba(65, 45, 30, 0.07);
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: var(--dark);
+    font-size: 32px;
+    font-weight: 700;
+    margin: 35px 0 15px;
+    letter-spacing: -0.8px;
+}
+
+/* =================================
+   02. NAVIGATION
+================================= */
+
+.header {
+    background: var(--surface);
+    padding: 19px 6%;
+    width: 100%;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 3px 12px rgba(50, 35, 25, 0.03);
+}
+
+.header ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 42px;
+    list-style: none;
+    font-size: 16px;
+    flex-wrap: wrap;
+}
+
+.header a {
+    text-decoration: none;
+    color: var(--text);
+    cursor: pointer;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.header a:hover {
+    color: var(--primary);
+}
+
+/* =================================
+   03. FORMS
+================================= */
+
+.myform {
+    width: 50%;
+    max-width: 520px;
+    min-width: 300px;
+    margin: 45px auto;
+    padding: 35px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.myform input {
+    display: block;
+    width: 100%;
+    padding: 14px 15px;
+    margin: 10px 0 20px;
+    font-size: 16px;
+    color: var(--dark);
+    background: #FAF7F3;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    transition: 0.25s;
+}
+
+.myform input:focus {
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(166, 93, 69, 0.10);
+}
+
+.myform label,
+.myform p {
+    font-size: 15px;
+    color: var(--text);
+    padding: 5px 0;
+}
+
+.myform button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+}
+
+/* =================================
+   04. DASHBOARD
+================================= */
+
+.dashBoard-Container {
+    width: 65%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.dashBoard-Container input,
+.dashBoard-Container textarea {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0 20px;
+    background: #FAF7F3;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 16px;
+    color: var(--dark);
+    outline: none;
+    resize: vertical;
+}
+
+.dashBoard-Container input:focus,
+.dashBoard-Container textarea:focus {
+    border-color: var(--primary);
+    background: white;
+}
+
+.dashBoard-Container select {
+    padding: 12px 16px;
+    font-size: 15px;
+    color: var(--dark);
+    background: #FAF7F3;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* =================================
+   05. USER HEADINGS
+================================= */
+
+#heading,
+#heading2 {
+    width: fit-content;
+    max-width: 90%;
+    margin: 15px auto;
+    padding: 10px 20px;
+    text-align: center;
+    color: var(--primary-hover);
+    background: #F0E5DA;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+/* =================================
+   06. BUTTONS
+================================= */
+
+button {
+    padding: 13px 20px;
+    background: var(--primary);
+    color: white;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    background: var(--primary-hover);
+    border-color: var(--primary-hover);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* =================================
+   07. POST SECTION
+================================= */
+
+#showPostuiContainer {
+    width: 85%;
+    max-width: 850px;
+    margin: 30px auto;
+    font-size: 16px;
+}
+
+.showPostuiContainer {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 12px;
+    padding: 22px;
+    margin: 18px 0;
+    box-shadow: var(--shadow);
+    overflow-wrap: anywhere;
+    transition: 0.25s ease;
+}
+
+.showPostuiContainer:hover {
+    box-shadow: 0 10px 30px rgba(65, 45, 30, 0.10);
+    transform: translateY(-2px);
+}
+
+.showPostuiContainer p {
+    padding: 6px 0;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.showPostuiContainer button {
+    margin: 12px 8px 0 0;
+}
+
+.showPostuiContainer button:last-child {
+    background: var(--danger);
+    border-color: var(--danger);
+}
+
+.showPostuiContainer button:last-child:hover {
+    background: #963B34;
+}
+
+/* =================================
+   08. PROFILE
+================================= */
+
+#profileCard {
+    width: 50%;
+    max-width: 620px;
+    min-width: 300px;
+    margin: 45px auto;
+    padding: 32px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+#profileCard input {
+    width: 100%;
+    display: block;
+    padding: 14px;
+    font-size: 16px;
+    margin: 12px 0 20px;
+    color: var(--dark);
+    background: #FAF7F3;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+}
+
+#profileCard input:focus {
+    border-color: var(--primary);
+    background: white;
+}
+
+#profileCard button {
+    width: 100%;
+    margin-top: 12px;
+}
+
+#profileCard select {
+    padding: 10px 14px;
+    font-size: 16px;
+    margin: 10px 0;
+    background: #FAF7F3;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+#profileCard label {
+    font-size: 16px;
+    color: var(--dark);
+    font-weight: 600;
+}
+
+/* =================================
+   09. GENERAL CONTAINER
+================================= */
+
+.container {
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* =================================
+   10. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .myform,
+    .dashBoard-Container,
+    #profileCard {
+        width: 92%;
+        min-width: 0;
+        padding: 22px;
+    }
+
+    #showPostuiContainer {
+        width: 92%;
+    }
+
+    .header {
+        padding: 17px 12px;
+    }
+
+    .header ul {
+        gap: 18px;
+        font-size: 14px;
+    }
+
+    .container {
+        width: 92%;
+        margin: 30px auto;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .header ul {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .myform,
+    #profileCard {
+        padding: 18px;
+    }
+
+    .showPostuiContainer button {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .dashBoard-Container {
+        padding: 18px;
+    }
+}

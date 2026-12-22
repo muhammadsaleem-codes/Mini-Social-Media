@@ -58,60 +58,112 @@ else{
  showPostUi()   
 }
 
- function showPostUi(){
+
+function showPostUi() {
 
     var getPost = JSON.parse(localStorage.getItem('userPost'));
     var showPostuiContainer = document.querySelector('#showPostuiContainer');
 
     showPostuiContainer.innerHTML = "";
-    var indexNumber = 0
-    if(getPost === null){
+
+    var indexNumber = 0;
+
+    if (getPost === null) {
+        showPostuiContainer.innerHTML = `
+            <div class="showPostuiContainer">
+                <h3>No Posts Yet!</h3>
+                <p>Be the first one to share something.</p>
+            </div>
+        `;
         return;
     }
-   
-   for(var object of getPost){
 
-    if(object.privacy || object.email == user.email){
+    for (var object of getPost) {
 
-        var privacy = "";
+        if (object.privacy || object.email == user.email) {
 
-        if(object.privacy){
-            privacy = "Public Post";
+            var privacy = "";
+
+            if (object.privacy) {
+                privacy = "Public";
+            }
+            else {
+                privacy = "Private";
+            }
+
+            if (object.email == user.email) {
+
+                showPostuiContainer.innerHTML += `
+                    <div class="showPostuiContainer">
+
+                        <div class="post-header">
+                            <div>
+                                <h3>${object.fullName}</h3>
+                                <small>${object.email}</small>
+                            </div>
+
+                            <span class="privacy-badge">${privacy}</span>
+                        </div>
+
+                        <div class="post-content">
+                            <h2>${object.title}</h2>
+                            <p>${object.discription}</p>
+                        </div>
+
+                        <div class="post-date">
+                            ${object.createdAt}
+                        </div>
+
+                        <div class="post-buttons">
+                            <button class="update-btn"
+                            onclick='updatePosts(${indexNumber})'>
+                                Update
+                            </button>
+
+                            <button class="delete-btn"
+                            onclick='deletePosts(${indexNumber})'>
+                                Delete
+                            </button>
+                        </div>
+
+                    </div>
+                `;
+
+            }
+
+            else {
+
+                showPostuiContainer.innerHTML += `
+                    <div class="showPostuiContainer">
+
+                        <div class="post-header">
+                            <div>
+                                <h3>${object.fullName}</h3>
+                                <small>${object.email}</small>
+                            </div>
+
+                            <span class="privacy-badge">${privacy}</span>
+                        </div>
+
+                        <div class="post-content">
+                            <h2>${object.title}</h2>
+                            <p>${object.discription}</p>
+                        </div>
+
+                        <div class="post-date">
+                            ${object.createdAt}
+                        </div>
+
+                    </div>
+                `;
+
+            }
         }
-        else{
-            privacy = "Private Post";
-        }
 
-        if(object.email == user.email){
-
-            showPostuiContainer.innerHTML += `
-                <div class="showPostuiContainer">
-                    <p>Title: ${object.title}</p>
-                    <p>Date: ${object.createdAt} - ${privacy}</p>
-                    <p>Description: ${object.discription}</p>
-                    <p>Email: ${object.email}</p>
-                    <button onclick='updatePosts(${indexNumber})'>Update Post</button>
-                    <button onclick='deletePosts(${indexNumber})'>Delete Post</button>
-                </div>
-            `;
-
-        }
-        else{
-
-            showPostuiContainer.innerHTML += `
-                <div class="showPostuiContainer">
-                    <p>Title: ${object.title}</p>
-                    <p>Date: ${object.createdAt} - ${privacy}</p>
-                    <p>Description: ${object.discription}</p>
-                    <p>Email: ${object.email}</p>
-                </div>
-            `;
-
-        }
+        indexNumber++;
     }
-  indexNumber++
-   }
 }
+
 
 
 

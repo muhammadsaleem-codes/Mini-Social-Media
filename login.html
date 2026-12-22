@@ -1,39 +1,73 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LogIn Page</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="myStyle.css">
 </head>
-<body onload="authStateCheck()">
-    <h1>LogIn Page</h1>
-<div class="myform">
-    <div class="container">
-    <label>
-        Email: <br>
-        <input type="text" id="email" placeholder="Enter You are Email Name">
-    </label> <br>
-   <label >
-    Password: <br>
-    <input type="password" id="Password" placeholder="Enter You Are Password">
-   </label>
-  <br>
-   <button type="button" onclick="loginHandler()">Sighm Up</button>
 
-<p>
-    Don't have an account?
-    <a href="./sighnUp.html">Sign Up</a>
-</p>
+<body onload="authStateCheck()">
+
+    <div class="myform">
+
+        <!-- Login / Signup Tabs -->
+        <div class="tabs">
+
+            <a href="./login.html" class="tab-btn active">
+                Login
+            </a>
+
+            <a href="./sighnUp.html" class="tab-btn">
+                Signup
+            </a>
+
+            <div class="tab-slider"></div>
+
+        </div>
+
+        <div class="container">
+
+            <h2>Welcome Back!</h2>
+
+            <p class="subtitle">
+                Login to your social media account
+            </p>
+
+            <label>
+                Email Address
+
+                <input
+                    type="text"
+                    id="email"
+                    placeholder="Enter Your Email">
+            </label>
+
+            <label>
+                Password
+
+                <input
+                    type="password"
+                    id="Password"
+                    placeholder="Enter Your Password">
+            </label>
+
+            <button type="button" onclick="loginHandler()">
+                Login
+            </button>
+
+            <p class="bottom-text">
+                Don't have an account?
+                <a href="./sighnUp.html">Signup now</a>
+            </p>
+
+        </div>
 
     </div>
 
-
-
-</div>
-
-
+    <script src="./login.js"></script>
 
 </body>
-<script src="./login.js"></script>
 </html>

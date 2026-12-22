@@ -1,50 +1,81 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SignUp Page</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Signup Page</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+     <link rel="stylesheet" href="myStyle.css">
 </head>
+
 <body onload="authStateCheck()">
-    <h1>Sighn Up</h1>
-<div class="myform">
-    <div class="container">
-        <label for="">
-        Frist Name: <br>
-        <input type="text" id="FristName" placeholder="Enter You are Frist Name">
-    </label>  <br>
-    <label>
-        Last Name: <br>
-        <input type="text" id="LastName" placeholder="Enter You re Last Name">
-    </label><br>  
-    <label>
-        Email: <br>
-        <input type="text" id="email" placeholder="Enter You are Email Name">
-    </label> <br>
-    <p>Gender</p>
-   <label for="Male">
-    Male: 
-    <input type="radio" name="gender" id="Male" value="male">
-    <label for="Female">
-    Female:
-    <input type="radio" name="gender" id="Female" value="female">
-   </label>  <br> 
-   <label >
-    Password: <br>
-    <input type="password" id="Password" placeholder="Enter You Are Password">
-   </label>
-  <br>
-   <button type="button" onclick="sighnUpHandler()">Sighm Up</button>
+
+    <div class="myform">
+
+        <!-- Top Tabs -->
+        <div class="tabs">
+            <a href="./login.html" class="tab-btn">Login</a>
+            <a href="./sighnUp.html" class="tab-btn active">Signup</a>
+            <div class="tab-slider"></div>
+        </div>
+
+        <div class="container">
+
+            <h2>Create Account</h2>
+            <p class="subtitle">Join our social media community</p>
+
+            <label>
+                First Name
+                <input type="text" id="FristName" placeholder="Enter Your First Name">
+            </label>
+
+            <label>
+                Last Name
+                <input type="text" id="LastName" placeholder="Enter Your Last Name">
+            </label>
+
+            <label>
+                Email Address
+                <input type="text" id="email" placeholder="Enter Your Email">
+            </label>
+
+            <p class="gender-heading">Gender</p>
+
+            <div class="gender-options">
+
+                <label for="Male">
+                    <input type="radio" name="gender" id="Male" value="male">
+                    Male
+                </label>
+
+                <label for="Female">
+                    <input type="radio" name="gender" id="Female" value="female">
+                    Female
+                </label>
+
+            </div>
+
+            <label>
+                Password
+                <input type="password" id="Password" placeholder="Enter Your Password">
+            </label>
+
+            <button type="button" onclick="sighnUpHandler()">
+                Create Account
+            </button>
+
+            <p class="bottom-text">
+                Already have an account?
+                <a href="./login.html">Login now</a>
+            </p>
+
+        </div>
 
     </div>
 
-
-
-</div>
-
-
+    <script src="./sighnUp.js"></script>
 
 </body>
-<script src="./sighnUp.js"></script>
 </html>
